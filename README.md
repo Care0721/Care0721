@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Care0721/Care0721** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://hulotte.jp/product/cupid/assets/images/character/chara_uta_illust1.png" height="520" alt="佐久真 詩 / SAKUMA UTA" />
 
-Here are some ideas to get you started:
+<sub>佐久真 詩 / SAKUMA UTA · © HULOTTE</sub>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/><br/>
+
+<a href="mailto:lainnb6666@gmail.com"><img src="https://img.shields.io/badge/Email-lainnb6666%40gmail.com-ff8fb1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://count.getloli.com/@Care0721-profile?theme=booru-jaypee" alt="visitor count" />
+
+</div>
